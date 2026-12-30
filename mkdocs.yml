@@ -1,7 +1,7 @@
-site_name: Geospatial Intelligence
-site_url: https://salimshehu.github.io/geospatial_intelligence/
-repo_url: https://github.com/salimshehu/geospatial_intelligence
-repo_name: salimshehu/geospatial_intelligence
+site_name: Personal Knowledge Base
+site_url: https://salimshehu.github.io/personal_knowledge_base/
+repo_url: https://github.com/salimshehu/personal_knowledge_base
+repo_name: salimshehu/personal_knowledge_base
 edit_uri: edit/main/notes/
 
 docs_dir: notes
